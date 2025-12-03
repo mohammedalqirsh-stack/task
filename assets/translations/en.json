@@ -1,0 +1,12 @@
+{
+  "app_title": "Mini Orders",
+  "orders_title": "My Orders",
+  "tab_new": "New",
+  "tab_others": "Others",
+  "status": "Status",
+  "total_price": "Total price",
+  "date": "Date",
+  "order_details": "Order details",
+  "status_new": "New",
+  "status_delivered": "Delivered"
+}
