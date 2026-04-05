@@ -17,7 +17,7 @@ class AddNoteEvent extends NotesEvent {
 
   @override
   List<Object> get props => [note];
-}
+} 
 
 class UpdateNoteEvent extends NotesEvent {
   final NoteEntity note;

@@ -7,5 +7,5 @@ abstract class NotesRepository {
 
   Future<void> updateNote(NoteEntity note);
 
-  Future<void> deleteNote( id);
+  Future<void> deleteNote(int id);
 }

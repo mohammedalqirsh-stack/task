@@ -13,6 +13,16 @@ class NoteModel extends NoteEntity {
           data: data,
         );
 
+  /// ✅ لتحويل NoteModel → NoteEntity
+  NoteEntity toEntity() {
+    return NoteEntity(
+      id: id,
+      title: title,
+      content: content,
+      data: data,
+    );
+  }
+
   /// fromJson
   factory NoteModel.fromJson(Map<String, dynamic> json) {
     return NoteModel(
@@ -33,4 +43,3 @@ class NoteModel extends NoteEntity {
     };
   }
 }
-

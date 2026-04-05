@@ -10,4 +10,3 @@ class AddNote {
     return await repository.addNote(note);
   }
 }
- 

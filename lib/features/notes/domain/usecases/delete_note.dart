@@ -6,6 +6,6 @@ class DeleteNoteUseCase {
   DeleteNoteUseCase({required this.repository});
 
   Future<void> call(String id) async {
-    return await repository.deleteNote(id);
+    return await repository.deleteNote(id as int);
   }
 }
